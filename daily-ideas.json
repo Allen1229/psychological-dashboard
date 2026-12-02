@@ -1,5 +1,99 @@
 [
   {
+    "id": "2026-12-02",
+    "generatedAt": "2026-12-02T21:59:54.510Z",
+    "ideas": [
+      {
+        "sourceCategory": "國內",
+        "sourceTitle": "張峻控花蓮選票「12票袋被拆封」 擬提選舉無效訴訟",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DWG8tLXh1YXlJYV83Yk1XbmV5V09nTmU4RHRSVElZMFFkaDBjX2NOWW9jU3hONlliVzJ1YjRSVjdLdTJ3RmhPM0FyYm1Ka0Joc05jQi1ZUHdyQm8?oc=5",
+        "theme": "【職場陰謀論】你在辦公室裡是被拆封的「黑箱選票」嗎？",
+        "resultCount": 4,
+        "style": "驚悚懸疑",
+        "description": "結合選票爭議與職場敏感話題，分析使用者在團體中是否容易成為被針對或黑箱作業的對象，滿足上班族的窺探與防備心理。",
+        "id": "idea-1",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【職場陰謀論】你在辦公室裡是被拆封的「黑箱選票」嗎？】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【驚悚懸疑】"
+      },
+      {
+        "sourceCategory": "國內",
+        "sourceTitle": "不知發票中獎！4幸運兒接警來電才知成千萬富翁 他激動喊：一定赴澎湖致謝",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPaDhmU2xtZkhNV0lZMF84ZFAtWUlHbjY5cEd2d0dvQWlNaFItZ2l5cUFEckJDWmZnenlPNGhQby1VbUsteGJCcUhYQTR2clRsbWo5T3RGbEdjcmYySzhCak9KM1ZSYU1mSlNFUE9EVlk5UHR3RWcteEJBaEpldFRKUUVIRjRINDlvb1F3RndJbGlXSGsxME5LTFZ4cDd2dDdENnFtRGMzcUJqTnZOMFp5YzZ2UWRlUll1c0RvRUpOQTd5U1BudmNGYnJwazl4LWcxQURHOU52RzdVLW53WjdpUmpzM3JLQmd4TWpDZDdWZktGZHg4Q2gxLUJSNGtHMzF5UnRDR2t1Y1VrZ2p3S3d0MGhhM1NRa1ZPV0UwbnI2UkxfUEF5N2QtM01WdFBSU0dCZGJDMmt5RG5JZndnTHVsWUc4NE5kbUlld0syb1otT2tiSHZncnhtR3BKYlJKY0E0NFJad0dZR1diSnBvN0xPRjRtQWxhQzhVbjBxd3RXa2ZOZHh1QXhacnRCOTQxdWpyRGd3U1NFY0NjY0Fsd1JGQ1NjQTE4YlJ0bEpUSjdtQVltc2V3M0V1ZTJzWEVBbXMw?oc=5",
+        "theme": "【財運爆發預警】你是那種「被動發財」的天生幸運兒嗎？",
+        "resultCount": 5,
+        "style": "千禧Y2K",
+        "description": "搭上千萬發票從天而降的幸運話題，測驗使用者的偏財運指數與對突發好運的靈敏度，吸引大眾轉發試手氣。",
+        "id": "idea-2",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【財運爆發預警】你是那種「被動發財」的天生幸運兒嗎？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【千禧Y2K】"
+      },
+      {
+        "sourceCategory": "娛樂",
+        "sourceTitle": "池昌旭、金智媛爆熱戀？密會挽手照瘋傳 經紀公司回應了",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPSmxRTmNvWUpvZ20yazE1cklaY2phNHA2VThjdlJXcFdoX2NsOElxYTdOYjQ0Qy05dWs2eWVEUS0zLUd5ejJ6U3otNUFrZzJSNC15N2YtbFozMi1DckNnVW00SnJ4SGNKMVlVcUtlSW5rQ2NwSkZRcHNpNHlwUzRhUzlWZld1cXg1UENDcDJ3Y01sbzlGOEhMNDJkdmJWWG1McF9xbWxSbjlDT2tMVm12bnhUTndta1d0UUdKLWxvNHVsazdFeGpuUjl4dVJzdnJNUDVPTGlSNVpDVGs2M0hGUDJCaDhuMHc1WUJBdUtLQkZINnRTTmszd1g1eGdfY0FwTDMwaVIwdThKcmRRN0hPMExUWks1LVhPUFFRaVE3R1FFZEtQZ2VXVksxUFNWaEZQc1hxSzhzTVY4NFhHTlNwWFAwRFpUSWdRc1pZM21WRkpmNzdsWkROaFFxYzdwZFZwNXBjOERmMDZxTTQ?oc=5",
+        "theme": "【戀愛雷達】當你談地下戀情時，你是高調放閃還是專業特務等級？",
+        "resultCount": 6,
+        "style": "唯美浪漫",
+        "description": "以明星熱戀傳聞為靈感，探索大眾在感情中面對「密會」、「官宣」或「低調交往」時的心理防備與戀愛人格。",
+        "id": "idea-3",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【戀愛雷達】當你談地下戀情時，你是高調放閃還是專業特務等級？】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【唯美浪漫】"
+      },
+      {
+        "sourceCategory": "娛樂",
+        "sourceTitle": "來台18年結3次婚！領身分證樂談「巴西、台灣選舉差異」：投誰都蠻爛的 田舞陽想生1支足球隊",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilANBVV95cUxOeTQ3RlZRY3I1RDQ4ZTItTjllaFh5SjlIdi1EZjNxS3BPX1hJZmpfLUtYd3FzT3lwMGdNdWpYZENGOEtKNmNMenlUWHpJNHFIUEcyWU1VRTl5UXh3UGV4c2pPSzNPTjI0Y3BBbUcyWnRJRUpuWnB5bjVsdWdpdFFMaldROG5Vc3oyVFlLTkU4bkhNOEM3WHNkdzJBNVFISFVPNmtMUFN4eVZoZ1FmZlFNQ3lZam9QTWVFMnFQUkxIeWVZRHJZeVFkQzllYXBDSFFmSElnQW8tVXdNT3hpTkdKZVktRkxUVXVCekVtLWZ5UU0yWVhsWVAzLXFmLW1qeDUybGN2MGxMTV91Z21KeFpzVklab3FlalB0ck8tbXV4c2FwX2xwdTR3dm1PRU1YeFhpaWd2RlpZak12Nm1JR0VQSHU0MW9uV2dud1c0Uy1GM0h2UWdNZVVlTlB6UVdjSlhHYi13bHNwZXlXdTRuSWgyN29WMFZkS0VJWFpFUUEzb0ZlYy1ET2U0SFZpWnA5cV90OFdROQ?oc=5",
+        "theme": "【情感持久度】你是哪一種「越挫越勇、屢敗屢戰」的戀愛選手？",
+        "resultCount": 4,
+        "style": "美式波普",
+        "description": "藉由來台多年結三次婚的戲劇化人生經歷，測驗使用者在面對挫折與感情時的韌性與樂觀程度。",
+        "id": "idea-4",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【情感持久度】你是哪一種「越挫越勇、屢敗屢戰」的戀愛選手？】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【美式波普】"
+      },
+      {
+        "sourceCategory": "財經",
+        "sourceTitle": "股神巴菲特沒騙人！遺囑點名「標普500」 股災4檔ETF幾乎沒跌",
+        "sourceLink": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQa1Zub0hrQngwbi1MMm81SG03M0t4ZEgxT2V5eXp4b3hhc1NOWkVTci1hQ0F4cC0ta0cwTGxKWWlYM1BsSlJjSGNhcnFIbzFfeGZBUTBjRGt6LU5fSlJjUnNOc3E4a1hCSjlkZDI0TnBoR2ljU09WTm9RMlV0ZmlfMHJTOUktbVZ2MURzUkhiZW9Sd3NfeV9HQzd3aXdsRDFVNWstYzFLUGtRUE1fUW5lN21sWHpPbTRpck9FT0lRb1V0RVdmTU9IT29PakpkemJyd2JMdHotZ0xsV1FaZGhlTS1Jdy1qd1dERGtKbUJLMzFtNTRuYVl1YkNVOVRjNlRlaVJXaDFTZ203Wk50bDZkeVhfSlp6QktMbUhDZ2FSbFA1b3NNbXJLZkFDbDFpd1hDMWxPajYyelJ5UTQ4WWVZTjBlWlI2M01KWWFUNUpHUTF4SlAtVEN6Z1g4Znp5LWM5MHFqUVI1aDdXNFZkS3NxaXF2YzlNdGR6c3FTc09hTExuRS1xaUE?oc=5",
+        "theme": "【抗壓指數】面對大風大浪，你是穩如泰山的「標普500型」人才嗎？",
+        "resultCount": 5,
+        "style": "科幻冷冽",
+        "description": "以股神巴菲特的穩健投資策略為喻，分析使用者在面對生活壓力與突發危機時的抗壓與避險性格。",
+        "id": "idea-5",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【抗壓指數】面對大風大浪，你是穩如泰山的「標普500型」人才嗎？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【科幻冷冽】"
+      },
+      {
+        "sourceCategory": "科技",
+        "sourceTitle": "黃仁勳認了婚外情不只一次！在國會向妻子、輝達同事道歉：我希望他們能夠走出傷痛",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOVFh5NHVwQ0U2T1dLTTVURjNYQzJEVjJSblJyTzQ2eXN1SjdBZUNpdzhabW0tOUlWdUZmZUE2MGJza1l1V25XYm5lRjUxcWdJS1ZoQ0wzS2dXM1JYWjJFcWJNVzdhSDdNSUcxemJlanducHZhTmUtNmJ5S1JGbDJpZm9SMEx5ZHBJa2JSc0NpNEtWU1BmVTFpdTVrbEVaREdCandDWTVzT1lZZUJLRHU3YklBYjZlN1J4UXY0QktkeEplb0lKQkl5S05hakZlMTMtRUYxN05qMHFiQXM5ZDZ0X3ZvMXJiUGFEaGNIblZjSVpfQ1lMQXE2bEJUSU1CTkRIdC1lRmt5WmtyWGY3U2dsZHlTUElOLTR4eWZLTmxZWU9lcTNjWGtxMFZtZndMLWVxRy1Yb3R1TXlFVDVQWDJRazZ2QkwzMktkaGpRanZ5cnpwVWQ3djY1dzM4ZW9lTEhuXzY2aWpSNDVGYjd0WEJyODBIYTQzSDR6SWllZW9WQUdsSjNUa3h4ZjIzWGVMT3BSTk5xakdNWjBCR3RacTk3UXpUb1JDX2xZeGxPTENDSlBRRGhqME1VRlRYQnRQUk1KQ3RHakNRTWwzLXBhNGlrcnV0VUo3X2p6Rm9XZm5OM0RSc09JUXJpNG9IUkVzMmd1QXBVNTRPdTg?oc=5",
+        "theme": "【危機公關大師】當你面對人設翻車時，你的「道歉誠意」能拿幾分？",
+        "resultCount": 5,
+        "style": "懷舊報刊",
+        "description": "結合科技大佬的道歉話題，測驗使用者在犯錯或面對公關危機時的應對智慧與心態轉折。",
+        "id": "idea-6",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【危機公關大師】當你面對人設翻車時，你的「道歉誠意」能拿幾分？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【懷舊報刊】"
+      },
+      {
+        "sourceCategory": "科技",
+        "sourceTitle": "巴菲特擁1600億美元卻節儉 89歲才換iPhone",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPWm9BNGZLVU9CS2RrcW5jMTVwR0ZCVG9KMmZIeEI4Mk9wcVhMWjdfc25jME4yOEhZSlo0UHJsbzB5ejM4WGJ4cWE1c2NGdV9KS29yOXhVdHhEOTJWSmdXSlZwOXJ4R25vMUJkWVp1a2E5bHFEQ0pTMHdSa1JJbHJZMlItYWZpU0hUNTVzcl9jWWZsLXJWblZUNnhjSC11NG1pejRnVHB5SlRQNl9GNUNwblZmUV9ZX01pbDRXSkN2d0NDcHB2alMtdmhvejFLY1U5OXh6QkliSDNrc1FSUlVRVnZhMHNNd2h1MUtBZmZjZXdmaUZDTW52NmxvYU5JWUVNc0E3WmlEYnZhU19TV292djNUZDN1TkRXNUE?oc=5",
+        "theme": "【消費人格檢測】你是身價百億卻極度摳門的「巴菲特型」省長嗎？",
+        "resultCount": 4,
+        "style": "極簡質感",
+        "description": "以巴菲特擁有鉅富卻極度節儉的反差為題，測驗使用者的金錢觀與物質欲望指數。",
+        "id": "idea-7",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【消費人格檢測】你是身價百億卻極度摳門的「巴菲特型」省長嗎？】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【極簡質感】"
+      },
+      {
+        "sourceCategory": "體育",
+        "sourceTitle": "MLB／大谷翔平「消失」了？大聯盟封館撤下所有球員照片、影片 連名字都不敢寫",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQVlRLclNIeWNDSXExazA3LUNlbk1lLXpFcU5HYm9ocW00bEx6WlE1TUhCMXRsc0NWOXRoa2RVaG5VSzV5NGJEVnZFVWNycERUN0dOcG9hUTk4RzFaaGVMUkpBU3dpQVhSbVNnNTFUbGFRR2ZJZGpmWFRTazY0RVEtZWVGazhrQVBGcFBkWjN0bjlxTE1XRTcwVktmVkEwMmRLVXJNalJvQjVkTHVBVkZNMW9QeUVEOThvZF9fQjNmSzh4cDREU1Y0VFJ5NVZ1LWxZSzVsbnpvNWZuMDQ2QnlmNHp0RzZCZjdJMkpiUDEzTDVUTkVWckF3YlcxNmpHWEl6Z3huUVhTaXR1dVBESlpZYmxzalJ5SDVteUxxV2lERFFrVHR4VDFxUWN6WnZQb0dpUWFCUEFBZDJEV3lfZDNXNjJMV2RPekRQNzlKVU9EdlN3LXJMOUE?oc=5",
+        "theme": "【隱形指數】如果世界突然把你「封鎖/消失」，你的存在感還剩多少？",
+        "resultCount": 6,
+        "style": "霓虹賽博",
+        "description": "藉由球星照片被撤下的『消失』話題，引發大眾對自我存在感、社群影響力與邊緣化危機的趣味思考。",
+        "id": "idea-8",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【隱形指數】如果世界突然把你「封鎖/消失」，你的存在感還剩多少？】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【霓虹賽博】"
+      }
+    ]
+  },
+  {
     "id": "2026-12-01",
     "generatedAt": "2026-12-01T16:36:52.472Z",
     "ideas": [
@@ -808,122 +902,6 @@
         "description": "職棒球隊引進新教練，代表著團隊策略調整與對未來的期許。此測驗可將使用者設定為球隊經理，面對團隊補強或困境時，會優先考慮戰術、人才、還是團隊士氣，藉此分析其領導風格與團隊管理哲學，提供趣味的策略規劃分析。",
         "id": "idea-10",
         "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【你的球隊需要大補強！你是「戰術大師」、「伯樂識才」還是「精神領袖」？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【復古像素】"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24",
-    "generatedAt": "2026-11-24T10:23:31.844Z",
-    "ideas": [
-      {
-        "sourceCategory": "國內",
-        "sourceTitle": "【國內】李四川、蔣萬安新北造勢喊2萬人！空拍鏡頭轉彎一掃「驚見大片紅色」人潮實況震撼放送 - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNVWpudUFTWHk1QzhGeTZnRmJOQVFCUW9KcTU1dUtZV2dYaVVOMmhubWl4MHdNa3RLOWlra0s2blNLMXhSSFFTckwyQ0k0em1za2NtZDhVUU1RZC1zNTQ2ZjZiVEMydm1HZ0tEenh0NEZ5cHJfWkhGbjdzYXVkcy1rQ09MN1RzRC1SaGNlMnJzdDBBSFg0RE93ZU9iOTJzVjNyR2pDclFmWFR0RXBpOThST2FRUzJvRHVqOXh5Z2tTQ1pudWxDUjF5Z3F6cFRZd3hnSUZPREN1eFl2bnB3bzh4VEs1Q09jZmpobWFTcER3bmZENDZVT3hXTFhYMDJpVE01VkFLQkhwVXlMLWZOUm9fdUtKaVE2QnctNTVFWUNJUlNDTGtadmZjTXhwaU1MWXp9RGxhaXdBTzNibmxiZHNWTmZUVDNtSE53V3Z0VjMyQm1xb3Y4UXUyelJaWl8wcU5NOW00NEJITS1kX05VTDI3M1ZPSEFHWXlEdEdURjZJOE1SM3Jrd29ZZmh1TV9qc2xFWWc?oc=5",
-        "theme": "你是造勢場上的哪種人？從群眾行為看出你的社群影響力！",
-        "resultCount": 6,
-        "style": "美式波普",
-        "description": "此話題聚焦政治造勢場合的人潮與實際人數落差，引發大眾對「群體」與「個體」在公共事件中角色差異的討論。測驗可引導使用者思考自身在大型群體活動中的行為模式與心態，例如是熱情投入、理性觀察，還是容易受氣氛影響，進而分析其在社群中的影響力與決策風格，增加自我認識的趣味。",
-        "id": "idea-1",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【你是造勢場上的哪種人？從群眾行為看出你的社群影響力！】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【美式波普】"
-      },
-      {
-        "sourceCategory": "國內",
-        "sourceTitle": "【國內】北東週二又變天！週三各地轉涼雨綿綿 投票日天氣一次看 - 自由時報",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRZkxuSzdHWjhZcEVNMzk2ZW9ZX0hCU3V6NmVaOHU1VWdhbjctVDdOMHFwV1hXZGIzQ2VYcG5IVE9DcFl6Yl9Kc1pxZF9vMEgtbTBKOXpQUkhZRWpoUVEta2o1Y2LSAWpBVV95cUxObUh1bUkxQWRXNlp0WVloXzUyUWZzRXc1ZnFJZjZtbkFMQUVzWTIzdUdnV2tlcTdzNlJsMGxyQ0lmcXNBSGhodEFLT2JIc0sxLVI0VUVRT0xNbXMwdGYzdnpHN1JRSE1Hdkp3?oc=5",
-        "theme": "投票日天氣揭示你的性格！你是哪種『選前心情氣象』？",
-        "resultCount": 5,
-        "style": "清爽動漫",
-        "description": "天氣預報與投票日的結合，暗示著變動與不確定性，也與個人的心情和行動息息相關。測驗可將不同天氣現象與性格特質連結，例如晴天代表樂觀積極，雨天代表思慮周全，讓使用者透過模擬投票日的心情，探索自己的決策風格、應變能力及面對壓力的態度，增添趣味與話題性。",
-        "id": "idea-2",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【投票日天氣揭示你的性格！你是哪種『選前心情氣象』？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【清爽動漫】"
-      },
-      {
-        "sourceCategory": "娛樂",
-        "sourceTitle": "【娛樂】2026金馬獎／11/22頒獎典禮登場！得獎名單、直播平台、紅毯星光一次看（不斷更新） - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPaWJSWlptUWdBNlFSbFlkSjNVS0I5ZXV0X0ZBTG5PSktUWWFtaTE5Z3p6ZWFMaG5yLVJnTC05eW11aVpSRm5kTDc5V3VpSWMzajJSa2dYeUltUUZ4enlnblpFNVF0eGt4NlphWElwRjZQQ2c4UlVRb01UekE2eW05WHdiWXBsTFJ6cjJycmlfMUVZNzBTaGdXb3FyQjFOY0Q3YW0zTHRHV2cxdFh6bWEtT1hpeWxmd0NHYjE3NXRZOHFER2JoWEZjLXhESlV6bHdMTzN5WHhIV2MzMDFaNFl5U0VuaDJXejRWeFJFVUJpd3BEUmNyR21UeFhHZkRGODNwTkRQZTB0M2E5U2RaLUJMUmxERVVYc1NOSWJPbWh3VXNoTERBMWJzclo3WF9iYzdpTmhCTW9EVkJDd1ozd1R1S0RHUUVzWUtUNFV6TnZraHJ6SlVDNmtCRC1HRG5DSFdzNlJVVDM0LVNLdDZRSnp0RDBmN2lHelZBd3FHcnlPR3lpUFhoWXVGWGlaeDJoOXYyN0JacG1MRjNUQ3V2SjBtWGlXQ3RkVzBZZWFHSUNuS0lwYWNNZkxacDJJb3dabU1pbFV2ZlRxV0czYklSRlpIYWlXd0R5OGRVeGtZbG4tcmk2b1N6WlpaSlBWS0hMcHJZbHFxNXNod3hiVWNi?oc=5",
-        "theme": "金馬獎紅毯星光大道！你是哪種『影壇潛力股』？",
-        "resultCount": 7,
-        "style": "奢華宮廷",
-        "description": "金馬獎是華語影壇的盛事，紅毯星光更是萬眾矚目的焦點。這個測驗能讓使用者想像自己身處影壇，扮演不同的角色。透過回答問題，探索自己對於電影藝術、時尚品味、人際互動等方面的偏好，進而分析其潛在的影壇人格特質，滿足粉絲對娛樂圈的憧憬與好奇心。",
-        "id": "idea-3",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【金馬獎紅毯星光大道！你是哪種『影壇潛力股』？】\n2. 結果數量：7，並請自行根據主題設定 7 種細微不同的人格分析結果。\n3. 風格：【奢華宮廷】"
-      },
-      {
-        "sourceCategory": "娛樂",
-        "sourceTitle": "【娛樂】胡錦哭心碎送走顧安生！李四端憔悴拒受訪「說不出話」 - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQS2lQU3k5TjFWVENFVnkzN0kzUnMtaEZiYmd2Qk9QX1RReC1ISVhpYWtUNzVKSXVBMnl0Tk12SUYtcTktVDJVVVZxdV9fWUJmbVZUaW93ZnlBUm1FVzBMQ1BnZ0I0YW5NOHRmNkRJeFBJcGdES1d3cDEwTmJHeVNNSlpLd1VwZWl5VjAyNzcyZndYTE93Vmd6QlI3bGFmOFhGZk1IdGtneGlmUEJfUV9IaUZoZVk3UzJXSEQtelBYS2hvRXRPVjRtdUt4WHJvYUJvdU1JVEt3dzFOU2FTc2hoeXVsY3BjaEZxZGhRcWMzRklYSURHdHRnbU5KLVA2Y2F3bC1aZVdaMXhWQ1N3LTlvSU5VMmhnME1GOXJQUUZaRGM2M0t4b29WNTZ1Y2d5Mm56bGE2YmFNZm5PZUQ2NEp0Z0o3U2JNVnJMUF9HbWVYZGJ3LU4ybng0ZFVjeDFpQQ?oc=5",
-        "theme": "面對離別與哀傷，你的『情感處理模式』是什麼？",
-        "resultCount": 5,
-        "style": "溫馨水彩",
-        "description": "名人逝世引發公眾哀悼，新聞著重於親友的悲傷與情感表達。此話題觸及人類最深層的情感議題——離別與哀傷。測驗能引導使用者反思自己在面對失落時的情緒反應與處理方式，例如是選擇默默承受、向外尋求支持，或是以其他方式表達，藉此了解自己的情感韌性與同理心，在溫柔的氛圍中獲得共鳴與自我理解。",
-        "id": "idea-4",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【面對離別與哀傷，你的『情感處理模式』是什麼？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【溫馨水彩】"
-      },
-      {
-        "sourceCategory": "財經",
-        "sourceTitle": "【財經】黃仁勳離開11天就回歸！川普喊「怕被中國挖走」曝習近平敬重他：沒留輝達恐去華為 - Yahoo股市",
-        "sourceLink": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOR3NMR1JvNHpLeEpOa3dtSGRmSEpYX25IX2JmbDE0RUxaQjBzZkJ6dmFmTWo5eTdYbTRQX3pzc19DeldBX243d1FOam1pOV80TzBzaXlMTkh3SE1PTC1TWDFsRlkzRmlfQWZJaEVkY0JiOGJLQjZOcFdETHhjS0NnVHdpcW1ZS0RVdllPMDgyTnRRallRU1BzakM2bUJuVlN5czk5ck9YbmxfNTdKLVJwTVg1aVpGYVh4QUpPWWtKX0FKLWFRRUdpT094NzRaVGswNUh4QVZVbEFEUlFxcnRYcFh6NkVvMmw5ZXlrcW52UGZTR2ZqZW1nOFlDX25qZllfdVh1T2s4YTM4bF9YUzY4eTlHMUIzX0JNeEFzY2JvZHNKN2pzX2x1U2ZZRGVJSG9PSlZKZ1ZqeEFwVnE3ZFByczRPcXlQTDNUQ1BrU3p6Sk01R3hhT1g5RVN1aHcwUWpQUW42ZktWMnNfcnljSUo3OUdzclltd1B3bTNUd0Y2NGNQaFIzN2lEZEpJampjSlFZSjFPbG82TGV1YW5BVFozQXlnUlVEUGhseVZub2tkTW5mTjBLVVNWMmVuUGwycGJEOHlJTnZ6c0dHLXVma3JlQjlJM19KUXJWak9OckJwWkxhN29nTTlKTG5LbUFwSVE?oc=5",
-        "theme": "地緣政治下的科技領袖！你是哪種『AI戰略家』？",
-        "resultCount": 6,
-        "style": "科幻冷冽",
-        "description": "此話題結合了科技巨頭黃仁勳、地緣政治與AI競爭，充滿了策略博弈與人才爭奪的戲劇性。測驗可讓使用者代入科技領袖的角色，思考自己在面對國際競爭、人才流失、技術壟斷等挑戰時，會採取何種策略與決策風格，是傾向激進創新、保守防禦，還是靈活變通，藉此探索自身的領導潛力與戰略思維。",
-        "id": "idea-5",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【地緣政治下的科技領袖！你是哪種『AI戰略家』？】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【科幻冷冽】"
-      },
-      {
-        "sourceCategory": "財經",
-        "sourceTitle": "【財經】不管台股狂飆！外資續賣503億、自營商暴砍810億 三大法人賣超1230.11億元 - 鉅亨網",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHeGRfeFNpN0xWNmhXU1hFMFVEWGRTd0dUeG1QRVdBWHhXVG52bEZJMTMzR1hMMUE2VWRXYW1ESTM1R2xDS1B0NVpXaFFHUk0?oc=5",
-        "theme": "台股震盪！你是哪種『市場情緒觀察家』？",
-        "resultCount": 6,
-        "style": "懷舊報刊",
-        "description": "台股市場的巨額賣超與狂飆形成鮮明對比，反映了市場參與者複雜的心理與策略。這個測驗能引導使用者反思自己在投資決策中的行為模式，例如是否容易受市場情緒影響、偏好長期穩健還是短線操作，藉由模擬不同情境下的選擇，分析其投資人格，並提供趣味性的投資小建議。",
-        "id": "idea-6",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【台股震盪！你是哪種『市場情緒觀察家』？】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【懷舊報刊】"
-      },
-      {
-        "sourceCategory": "科技",
-        "sourceTitle": "【科技】川普不准美企赴海外蓋AI資料中心！揚言課「巨額稅金」 力阻中企奪美國晶片算力 - Yahoo股市",
-        "sourceLink": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxQWndjQ0ctVzZjV2kyeWZKY192d1pEdnkzdmJONVhRdVV1Yk5ldWVLSEdJTmREdEEwbzJVMG1xOXo5ZWdYZHE4d0tSSFFCcXEwaDNGSnBNbGRxUHZZYnpiT0pJSXE3WThSRUo5Z2tqMkk2QS1rWEhUenpSZXc1Zkxjb3IyY3ZfSHc5VTJUR0U2RVFvbHVDNUFqZVZ3S0RMS20yd1pIWEZBNkkzNE1NNXFLaFo2YnlfYkFydVpnVVZqYXU0YUMta2FEVF82elR5RDhNVFZxNVgzYl8zbTJUN2FxX0ZrTnRLQ0c4WmpmQWdrNDkyblhseVdjQkNxSE1ZSDdXSlF6dUxyNzJEazZxbk5NX08wTVhBeGc5M2hpbFpzZThfSjF6UnZXUzlkSlV1U21WS1RxckNEZEtLTk9Xc0pYM1pnWEJjdFhSSk9JNXl2VW5vNFpkMmhEMi1RSW9Lc0VOYldmSUh0a28tdmFLSjJQS2FmdC1RQUhHcEEzVVA4Um13aGRCakppTnk3VE1SYW9CZTh3eS14R24tYzcwdWx0TlpIUEtVaTVkUW9ob29lSjNlUmt2c25VczFIeXQzMmlWLTdSN2RCSDJmTFdXNk44R0prOGhLV004VS1vVWpGSi16dw?oc=5",
-        "theme": "AI戰局升溫！你是哪種『科技政策制定者』？",
-        "resultCount": 5,
-        "style": "科幻冷冽",
-        "description": "川普的政策聲明再次點燃了科技與地緣政治的戰火，涉及國家利益、經濟策略與AI發展。測驗可讓使用者想像自己身處決策核心，面對全球科技競爭與政策制定時，會如何權衡利弊、取捨價值觀，是傾向保護主義、開放競爭，還是尋求平衡，藉此探索自身的宏觀視野與決策風格。",
-        "id": "idea-7",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【AI戰局升溫！你是哪種『科技政策制定者』？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【科幻冷冽】"
-      },
-      {
-        "sourceCategory": "科技",
-        "sourceTitle": "【科技】黃樂只是門面？52歲中國男操盤輝達晶片走私 - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPd0tOU0ZndXRENWh3cjJzWjQ5SC1wNDk3VjZrdkZYLUU3R2JFNHR5dkhvUG10RTB1Tnhnc3FFRmhwUmgzT2liMEJjX1h3VTZsUm1TOGYzMl9CbVRnekFBbXFxcWFTQ0NVdF9rUlFnMmFrenp2ZjJwNUVLVmRuZ0hReHFycWN4NE9mUVlBcmY1ei1mQzZpUGNNVTV5NElLZkdwTmV3N0kxYm1jdXQ4OFN2RERfa0oxdVBmN3FQQi1TN1pWSnJBQ0ZKRTJDeUU3eDh3R292MFR0Zy05N0lOaDl2YkpzbkpERjkxVnctY1RYMDVJc09TVG1SNjNXZ2pYTUM5YXVmQ1ZzVXpCZHp4c0tUUG95ckpuQ3E1UXdUN0doeDVSaGxvazUtdEpPbkFGUEU?oc=5",
-        "theme": "科技產業的灰色地帶！你骨子裡是哪種『商業嗅覺』？",
-        "resultCount": 6,
-        "style": "驚悚懸疑",
-        "description": "此新聞揭露科技產業的灰色地帶與晶片走私，充滿了神秘與道德邊界挑戰。測驗能讓使用者思考在充滿誘惑與風險的商業世界中，自己會如何判斷情勢、做出選擇，是嚴守規範、伺機而動，還是游走邊緣，藉此探索其對商業道德、風險承受度與機會掌握的看法，引發對暗箱操作的好奇心。",
-        "id": "idea-8",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【科技產業的灰色地帶！你骨子裡是哪種『商業嗅覺』？】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【驚悚懸疑】"
-      },
-      {
-        "sourceCategory": "體育",
-        "sourceTitle": "【體育】中職》破萬龍迷熱情參與封王大遊行 古久保神隱、葉總「靜音觀禮」 - 自由體育",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiYAFVX3lxTE1DVU0zbS1aaWRaZXdsVGJfYkJVSWx1VmtqQjBva0lfREIzSEtrMF9DM2JYbDlQbWlLOVBZWm5DUllxczhMMm5oTF9yczVUVzBRMVVtUHhqTnVBcEFpdWRQMtIBZkFVX3lxTFBXQ0kzYjdHbnd2R21ZWkV3RzNVb1NoRUFkcmpXY0FuUmtjOHBJZEY1c294a0ZsR0tZYWZORVhDVUp4UWxtbk1yX2xiV3g0VGcyLWRqT0ptbmZLNXZyZloyekV6XzJwdw?oc=5",
-        "theme": "職棒封王大遊行！你是哪種『勝利慶典參與者』？",
-        "resultCount": 5,
-        "style": "美式波普",
-        "description": "職棒封王遊行是球迷與球隊共同歡慶的時刻，新聞同時點出教練的不同反應，增加了趣味性。測驗可引導使用者想像自己身處勝利慶典中，會展現出何種情緒與行為，例如是狂熱投入、享受氛圍，還是理性觀察，藉此分析其對集體榮耀的參與感、情緒表達方式與社群互動模式，讓棒球迷們能有趣地對號入座。",
-        "id": "idea-9",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【職棒封王大遊行！你是哪種『勝利慶典參與者』？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【美式波普】"
-      },
-      {
-        "sourceCategory": "體育",
-        "sourceTitle": "【體育】中職》2戰吸逾萬人進場！洪總戴捷克隊帽子 交流賽人氣旺 - 自由體育",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiYAFVX3lxTFA4VEdFYkhKaUw0cE55MDRDRVpmY01NUURMZ2J1TklJbk94UVRScTVvVUhJbE9JTDZsUURoQVNQdzhER2FJYzF3aERVYmQxYTJ5Um1UYmozMlV6Ym1kTkJmedIBZkFVX3lxTFBDMUtxYVNpazdabFpiQkxESWxZbU5TUmpOalRjOTJMRTI2OHl2MHZreWwtT3pOSlBqczhxcEVkWlFTamgxX2pOZnd6MDNKeDFDcENjalhyZEJkc0w4aEFfZzNJMmVLUQ?oc=5",
-        "theme": "國際棒球交流賽！你是哪種『賽事觀察員』？",
-        "resultCount": 4,
-        "style": "清爽動漫",
-        "description": "交流賽的高人氣與洪總的特殊裝扮，顯示了球迷對體育活動的熱情與參與。測驗可讓使用者思考自己觀看體育賽事時的心態與行為，例如是專注戰術、享受熱鬧，還是喜歡分享討論，藉此分析其作為體育迷的特質，以及對於國際交流的看法，提供一個輕鬆有趣的互動體驗。",
-        "id": "idea-10",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【國際棒球交流賽！你是哪種『賽事觀察員』？】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【清爽動漫】"
       }
     ]
   }
