@@ -1,5 +1,121 @@
 [
   {
+    "id": "2026-12-07",
+    "generatedAt": "2026-12-07T08:54:03.825Z",
+    "ideas": [
+      {
+        "sourceCategory": "國內",
+        "sourceTitle": "【國內】黃國昌還沒收到國民黨答案！柯文哲開嗆了：要哪種合作模式你自己講 - 三立新聞",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhMmxSRFJ2dng4VHQ5QUJLbkZPelBoNDlKUW1MSEt0Sm5FWUF4TnQ2bE13aUJrSEVINWZCbFMyYnFvcGxMMF80atIBTEFVX3lxTE9FNnQ2X1h6ZjVRQWt1SXk0RDV3b1BwcWJRUGthTjdnczEyMHNtR2pYS2FxVmVsbndqR0Q2aVRHUDR0QXZ6UHhqSE5sZ2w?oc=5",
+        "theme": "【職場談判心理測驗】你是哪種政治協商高手？測你的職場談判心機有多深！",
+        "resultCount": 4,
+        "style": "懷舊報刊",
+        "description": "政治人物的談判過招往往充滿心理戰。此話題能延伸出職場上的利益協商與合作模式風格測驗，分析使用者在面對衝突與合作時，是屬於強勢主導、被動觀望還是條件交換型，精準切中大眾對權謀與職場生存的興趣。",
+        "id": "idea-1",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【職場談判心理測驗】你是哪種政治協商高手？測你的職場談判心機有多深！】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【懷舊報刊】"
+      },
+      {
+        "sourceCategory": "國內",
+        "sourceTitle": "【國內】新北林口路邊撿到「台北大安選舉有效票袋」北市選委會回應了 - UDN",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IVnJqYXNYWTFBWnJsdEZPUWkwQ1Q2OFAzT2tCX3FSN1diNmM2Zm9pY3pHOW12M3JiZUZYcXdrckdoamhmUGV0V2RkcnNCTHk5T1NV0gFYQVVfeXFMUHE2V3l0MW9SdWs4aWJWYWw2WWxucWlmaUsxNWd1RFg4ZnZfeW00NXdtSGdLZEg0dEpqd2cwZlA0UGxSazktMVVPZkxOVU94bHdpaVpDYlRwQw?oc=5",
+        "theme": "【命運盲盒測驗】路邊撿到神祕選票袋？測你內心深處隱藏的「中獎與危機雷達」",
+        "resultCount": 6,
+        "style": "驚悚懸疑",
+        "description": "「撿到東西」帶有一種奇幻與不確定性，結合選舉有效票袋的荒謬感，非常適合做成帶點神祕與懸疑感的心理測驗，測試當生活出現突發狀況時，使用者的直覺反應與危機處理能力。",
+        "id": "idea-2",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【命運盲盒測驗】路邊撿到神祕選票袋？測你內心深處隱藏的「中獎與危機雷達」】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【驚悚懸疑】"
+      },
+      {
+        "sourceCategory": "娛樂",
+        "sourceTitle": "【娛樂】出道將滿20年...高雄AAA拿獎！金秀賢曝抵台第1眼就看見「它」 吐心聲：我還活著 - Yahoo新聞",
+        "sourceLink": "https://news.google.com/rss/articles/CBMigANBVV95cUxNMzBXOFhMNUVfcG9nVkNPOWdKaC0tQVVaR1l1X2h3MTMwWFJTMHAtcXIxMXJMTDhxOEtJYXFlYXVXZmxkcWtWNzVhUEhlbUZRR3E2MzVUdWFaQjFQa2thT3hweGpibM15UVByVS1nWWJIRENQNWc5NEpIRXQzVjNqZFA0ZG9aVHZZNTBJSy1VMjA2NHJGLWFyUE9hcTdqTGJ6dTZQUmxlZWFOZzE4Y3RoaUhUMWpJdVJoODNJMkdmbVFtTmI1bXZDOHpNTmhWa2ZuY0VsaW10eDFyaEljblNDZ2RjZVZfMDFVUTd4dVVuZXpFdjZHNmpDbThFVzJtREpjaHNmUjctRm1jRFV6T3J4MWVVNDdxQzJxN3hCZkF2UUZabFZGWG13LWhzTENCR045dmE3WUVNMnVHak5OWHdzdF9hQzlWZEN3VnFHbHdaTm9hOWNYTG1mNG5POERjUl92UkY3RGVpdk55ZEpyS1hReDE5ZGdkTWlZdXNtSk10VWo?oc=5",
+        "theme": "【生存意志測驗】出道20年的人生金句！測你目前的「內心抗壓與靈魂續航力」",
+        "resultCount": 5,
+        "style": "底片膠卷",
+        "description": "金秀賢「我還活著」的幽默心聲引發共鳴，適合包裝成高壓社會下的生存測驗，透過對生活細節的敏感度，測出使用者的精神疲勞指數與心靈韌性。",
+        "id": "idea-3",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【生存意志測驗】出道20年的人生金句！測你目前的「內心抗壓與靈魂續航力」】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【底片膠卷】"
+      },
+      {
+        "sourceCategory": "娛樂",
+        "sourceTitle": "【娛樂】AAA直擊／震胸舞來了！ATEEZ〈BAD〉震爆世運　崔傘開深V電暈5萬人 - ETtoday星光雲| ETtoday新聞雲",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNZnlGMFBBTGlJVFMzWGRxTlRiajRjMHBtcVVySzZZb3JwSngwaV9SRDVEQzFjZTY3Tm9GVXBYeC1lSnN4YUh5YU1ZdzlwUdIBTEFVX3lxTE1fWTFnTHdyYldXY3hSWnloWGhSNnUzR2owYWgwRWd4TXd5WmhpX0xzcHVxbHlEc1N2dzdySFprQ1FhNkE4d0cwWkdBaGc?oc=5",
+        "theme": "【舞台魅力測驗】行走的發電機是你？測你在人群中散發的致命吸引力風格",
+        "resultCount": 6,
+        "style": "霓虹賽博",
+        "description": "結合演唱會熱血、性感舞姿與強烈視覺衝擊，這個話題非常適合作為探索個人魅力、自信心與社交風格的趣味測驗，吸引年輕族群轉發分享。",
+        "id": "idea-4",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【舞台魅力測驗】行走的發電機是你？測你在人群中散發的致命吸引力風格】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【霓虹賽博】"
+      },
+      {
+        "sourceCategory": "財經",
+        "sourceTitle": "【財經】外媒驚爆輝達急喊卡！點名恐斷貨千億AI伺服器「華碩、仁寶不忍了」周日急發重訊反擊 - Yahoo股市",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNTVdnTWZKVDNxU1FGSG5vaFdybW8yTG13LUFNOWVUb21RV25jTHNxeWF3cUhoU3lqZWtxVEJ5NTd4bGpldURzNGJacVIxN0xaalJGY016azZYaDZaTjRSNWdlZHBoRmg5QjNLb2ZGZnBTeW5YZHJ3RWxiWEh0TWt4VnNTVk55ZUxKbjFPenpjc3d6bGxuQUpOUW5WTTdOOThKSmRuSnVfU3VOb1A0czNXTkdOSnVqbjVrTzd3d3dFejgyVG1Wa2M5Sk1oZ3A4cjlsLUgtMzlVZG90NU5ERHIxbFpPS19URUJJMTAwNXpCTzdOaDhDM2llR0dEbnZnSEUyMGdlcGMxMzhON0pfckFIN2ZXM2JBQUNfUFdxYUVtc0pqRTJCcFM0ckdNQXdlSjNYcEVxV2tPSEszMWpwQkk0QlJBeV9rZ3ZHNWlDVmRxT09PNDYtTFE2VE5pSE9KcW9PWXNLZ2hpNjBQNlRPbGg1OEctQ2t0anpJWUpxSTJRdXFQMlphM2JrSWtZOHctQTBoT0xZQ1RmcjRaY1RLb1NHOU1LcjdhbzhhTVlOYWFBMl9BblZtSHA0VlNoSXFqRGh6aW9iSy1tTjl5OU0xMnRQMHd1ZkdxQUVtb3h5YlY5N253b2o0Z2dMNWVpM0ZQSjNoblBWQVd1Q1BjNlk?oc=5",
+        "theme": "【危機公關測驗】當「斷貨危機」突襲！測你的高壓應變與反擊防禦指數",
+        "resultCount": 4,
+        "style": "科幻冷冽",
+        "description": "企業突發重訊反擊展現強硬態度，可轉化為職場人面對突發黑天鵝事件時的防禦與反擊心理測驗，探討個人在壓力下的「硬派程度」。",
+        "id": "idea-5",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【危機公關測驗】當「斷貨危機」突襲！測你的高壓應變與反擊防禦指數】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【科幻冷冽】"
+      },
+      {
+        "sourceCategory": "財經",
+        "sourceTitle": "【財經】輝達10-Q財報開天窗坦言內控存在「重大缺失」 重估台灣出貨- 日報 - 工商時報",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LVjVEc0x4Q1VteGVhWENXRDcwNFF0WGhzbVlXR1VTVDBtbS1zemhRWHAzbDJvU3QxbVlrNkRGSlFGWWxJc2tIbUVGcFhiYmVMS0NRVnN5UFVCdjBXc3p3?oc=5",
+        "theme": "【盲點檢測心理測驗】坦承「內控缺失」需要勇氣！測你連自己都沒發現的性格盲點",
+        "resultCount": 5,
+        "style": "立體拼接",
+        "description": "財報開天窗與坦言內控缺失的概念，非常適合反向思考，設計成一套幫助大眾自我審視、找出自己生活或工作盲點的深度心理測驗。",
+        "id": "idea-6",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【盲點檢測心理測驗】坦承「內控缺失」需要勇氣！測你連自己都沒發現的性格盲點】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【立體拼接】"
+      },
+      {
+        "sourceCategory": "科技",
+        "sourceTitle": "【科技】川普原想抽輝達營收一半！253頁逐字稿揭黃仁勳喊價內幕 - Yahoo股市",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVC0yb2p0V0NBSTdmeG94R2RPZjJSTDAxbF9aUjVrRWhLQWxyZjZ6bFE0b0t0cVNzXzNzaHRrQk80MnNYUjE3d3NnVm1jbHNiTUVwR01CZzZiRHJIalJ3MEpmNTlpMV9DTmdPbjYyc3E4SDhocEM1TGVIR0E3OHdFd3VVU3lKNDJxZE9fXzU0S2tVQVNwamUzUUxjdzF4T2xYdGR2cWY1VUVBRDNxVF80eklNcDNQNllzWl9JdEVsdXNVMzF1a29YVjlac0x0cWVzTEs2b29aTWMtRWpfM1E1RVAyMzBhc19HYWFKVzhyMGxzUWZBc0VPOVhTYzI0b2VDWnZ6SEJ4c0pIaXU0d1NLNFQyUHV0c25rWjY2SXdpdTRxd2ozZHFpclJiSHB6OTRTUTVYNXVDOGpIbTJ2MHlkUXoyaVFOQktxdGl3cWltNk02TkdTQXMxbXFqV3JMbkFvSFJKamcwTE01UQ?oc=5",
+        "theme": "【談判桌風格測驗】億萬富豪的喊價藝術！測你在利益衝突時的「談判籌碼籌劃力」",
+        "resultCount": 6,
+        "style": "奢華宮廷",
+        "description": "大人物之間的巨額交鋒與談判內幕充滿戲劇張力，藉此延伸出商業談判風格測驗，看看使用者在面對龐大壓力與利益時，習慣用哪種策略取得平衡。",
+        "id": "idea-7",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【談判桌風格測驗】億萬富豪的喊價藝術！測你在利益衝突時的「談判籌碼籌劃力」】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【奢華宮廷】"
+      },
+      {
+        "sourceCategory": "科技",
+        "sourceTitle": "【科技】台灣人壽爆資安事件！假日急發重訊：行動投保系統遭未授權查詢 - Yahoo新聞",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPN2NheFdxVGpLdDV4cHhOZ2FBOWhKeUVYdXpBZWhUUHF2WTJRTlhPRXF4TndLSkp0Q3YxcXQ2ZVQzVTI4T0dmaExvQmx3amRFOWZ5bEF1amZoSElJRnE3cGtfX1ZwbVZVc2RUR2dLUWExcGh3b2NJUUYwWmhITVZtTktSRmM2b09RV0ZERnFfQnNPT0tlQjJFWFkxOWpSVFBUakhwbkpsdHhwSkNFSU1KdkVlODBRVjdkdXk0c1J0Y0hESDNueWp5QVdqc1VxVHRnbWZGTlAyTkp1anNzaGZDXzZXRFI3UkdEY2NHQVl3NG9jbm5rWlBIVXk1UDlwYlBEaHFHTnlQZDFTb215YWtNbDF3OG9kMGY5UlhUaEcxeEhIdE51ZGxtVkd5b0hxTTE3X3dCMTdkS25ocy11aUZnT0FnQjZYMnA2OWpHVU5LS1Znek5JOFdqZTZad1oydG9sZ2FEU0tYb2RkNEFyQW1ZUU8wc0plZWsxVHNvb25CS3NTN05falZHNjZxQWZJR1p0OWhnSmpqT2lnZw?oc=5",
+        "theme": "【心防指數測驗】個人資安拉警報！測你的「內心防禦機制與秘密保鮮度」",
+        "resultCount": 5,
+        "style": "科幻冷冽",
+        "description": "資安漏洞與未授權查詢的話題，非常適合轉化為幽默的心理測驗，測試使用者平時對自我隱私的保護程度，以及是不是容易被別人「看透心事」。",
+        "id": "idea-8",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【心防指數測驗】個人資安拉警報！測你的「內心防禦機制與秘密保鮮度」】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【科幻冷冽】"
+      },
+      {
+        "sourceCategory": "體育",
+        "sourceTitle": "【體育】中職》王勝偉親自談合約尋找續當球員機會 留富邦、到他隊持開放態度 - Yahoo運動",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOSTE0amRhVloxc0pZOExraHEtMktBNGVuRF9TNmlhRUNIZjRwNVdDWWhBY09Dc29CQjlucFg5d2tqRUxZR3NOY1pZOFdUTVNxLVlOMTU2M3ZWbnV4emlQVEc3MGNQRkdHMy1RVE9tWWRLczBya3RZeVlXcWNmSF9MU3BUelF0MU5ucTUyZjlMaGM4R1dsZFVUbTdwM3VLUDdPVUhXUVR5MGJQOE5YeDQwcEhPbGNVcTduMDRNQXRORG95amN3bFNWRm9KQjh6NG02a3FJc2hTM3JTc3gtcGszcW5fc1h2RllLWWNHTGZUVmRtMHhHVDVYZFVnSURwbm1EYk91OUV3bWRmV2Fydnl0c3hCUmhtaVlQZVJ0VmNOdFY3LS05VXMzcWRwaFFiOTlXYjEyMnBQRzV0RW1saFpKUjhGdG1ZZ2lqWmVfUmZlbEg5eUVYeVV3VGpuQ1BCV3JjQkxXbXZjampkcGVLT0ZkSTczQkJTVzBuUWRHeHFNTUJoWWdFNGxDS2didktKbjhXNVJESEp2TXo3VGpvcDNKTWh4YVlHamtsc2JkUVRwZUw0TnphUGllVE1jOUtUXzhEUHBvVEtwSVNndTA4eHBWVVdn?oc=5",
+        "theme": "【職場轉機測驗】老將尋求新舞台！測你的職場「第二春爆發力與轉職適應指數」",
+        "resultCount": 4,
+        "style": "底片膠卷",
+        "description": "資深球員面對生涯規劃時保持開放、積極尋找機會的態度，非常適合作為職場老鳥面臨轉職、尋求突破時的心理測驗範本。",
+        "id": "idea-9",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【職場轉機測驗】老將尋求新舞台！測你的職場「第二春爆發力與轉職適應指數」】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【底片膠卷】"
+      },
+      {
+        "sourceCategory": "體育",
+        "sourceTitle": "【體育】MLB／封館長期抗戰！球員工會全季最多補助744萬元 鄭宗哲處境最衰 - UDN",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OLWdzcTVwemtkX0hfYzZwYmxnelpOdkM0aE5rdUIxSTRvbWpkQ1VrMWtJdGdrUHE2VE91R1E0Y1NrSDdFbTRrZ3hIdDkzUXln0gFWQVVfeXFMT0tVUnl2SU9CbXpfeDlHTUJ6aEY2N25OLTdEbnhDM2lGWWR5emhXeW9CNUlCUnZvWGh6N3ZwNWVSZGMtbi1xWk1vYktoTy1qUDVTaHF2V1E?oc=5",
+        "theme": "【逆境求生測驗】長期抗戰心態大考驗！測你在惡劣環境下的「生存應變耐力」",
+        "resultCount": 5,
+        "style": "自然原始",
+        "description": "面對聯盟封館與長期補助的困境，這類「長期抗戰」的處境可延伸為測驗使用者在面對不確定未來與資源受限時，內心的抗壓韌性與生存智慧。",
+        "id": "idea-10",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【逆境求生測驗】長期抗戰心態大考驗！測你在惡劣環境下的「生存應變耐力」】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【自然原始】"
+      }
+    ]
+  },
+  {
     "id": "2026-12-06",
     "generatedAt": "2026-12-06T08:06:54.306Z",
     "ideas": [
@@ -786,122 +902,6 @@
         "description": "體育賽事中的大逆轉，總是能激勵人心，傳達永不放棄的精神。這個測驗能讓使用者檢視自己面對人生困境或挑戰時的應變能力和心理韌性。透過情境題，引導使用者思考如何化解危機、把握機會，並提供趣味性的自我激勵。",
         "id": "idea-10",
         "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【你的「絕地反攻能力」有多強？測測你的人生逆轉勝機率！】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【美式波普】"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-28",
-    "generatedAt": "2026-11-28T08:24:09.635Z",
-    "ideas": [
-      {
-        "sourceCategory": "國內",
-        "sourceTitle": "【國內】沈伯洋競選總部前開始搭設舞台 準備開票之夜 - UDN",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qRXZmMXhBQzluaDQ3MTFPQVlwVVR0TGJ1M0I2b0FIQzRMR3BIdnBYQ2NzODkySjNnaE1Ka3piMUtxTHd4aXVVUE1SXzl2a0ZEUVZ30gFYQVVfeXFMT05jSE04VzB2QVE1V1lKcnNWV3k2WC1YVDlGZHVobC1yVGhkMVkyQ3ZNaENQNTUwMGtpbkYwRzcyeVZyWm55V2ZZTGRmb0trb2RKY1RuVGJ6ag?oc=5",
-        "theme": "「你的開票之夜是哪種風格？」從沈伯洋競選總部看你的職場決戰力！",
-        "resultCount": 5,
-        "style": "懷舊報刊",
-        "description": "透過模擬大選開票之夜的氛圍，測驗使用者在面對重大決策或職場競爭時，會展現出哪種類型的應對策略與心態。讓使用者在趣味中反思自己的決斷風格，並從不同結果中找到啟發。",
-        "id": "idea-1",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「你的開票之夜是哪種風格？」從沈伯洋競選總部看你的職場決戰力！】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【懷舊報刊】"
-      },
-      {
-        "sourceCategory": "國內",
-        "sourceTitle": "【國內】破天荒！首都選前之夜沒國民黨主席鄭麗文　蔣萬安證實：要有取捨 - NOWnews今日新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Gclo2LU1fa0xTSzVsVEJQZnhkWkEyRUhOdGJDbUpKaGJjdWRqbm5feE5jdVFRUWtEcFBwb0NraXdfazM1cFA4SkRlVnjSAVJBVV95cUxOVTZBYW56bEpTSGliNHhBSW1ZTWRJRDBZR2EtWW5NYXJWb3BzaXZaQUR6N2RVSjJqdnNaQUZhZU53bTBnTXcwYWJ3c3N1QUhiR2RR?oc=5",
-        "theme": "「你的蔣萬安時刻！」測測看你在人際關係中會如何「有取有捨」？",
-        "resultCount": 4,
-        "style": "極簡質感",
-        "description": "以蔣萬安在選前之夜的「取捨」事件為引，設計一個情境測驗，探討使用者在生活、工作或人際關係中，面對資源有限或必須做出犧牲時，會如何做出選擇，揭示其內心的優先順序與價值觀。",
-        "id": "idea-2",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「你的蔣萬安時刻！」測測看你在人際關係中會如何「有取有捨」？】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【極簡質感】"
-      },
-      {
-        "sourceCategory": "娛樂",
-        "sourceTitle": "【娛樂】許光漢搭上子瑜TWICE隊友！爆緋聞7個月後再傳「異國戀」 小6歲「新歡」是她 - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQREVfRkllQ0U2UnFoNjF3S0xXV3ZYYUNwWEZrcThYbXZndXhna3dfY29GRy13YTJzdzFyZWtCdzdoWE9iTTIxaDNRRHFRWmtZck8yVW1xQ0RrR2p4RGlwNWFnU2hSUXNlZi0wNW9UcWwtQ0RwMmZmVDhoUFdtNEg5Z3I2UUV0bVNLQUVQMlE2dFM1WTBsbFAtbmhoWENNZ1h2TV9CMF9kbTJLS0RKZE83UWw3bmIxOXVLTmh0R3YzT1JlaENTZzFmMXgzZ09vb040dWxCdmR0a3lPWGZBdUotekhTUGpIT3FVY1dkR2tQaXZEanBBMWd3Qzk4NkR5bHRVc0JOZDRRRm55a2E5elRmNkRyOVNUUUtzdzBZUUw0ek92YzBoanJlc2RXcGlzX2x4SGtuVXpLaHQwVWRYVmc4WnlleW52bzVCb0g3NjVkMEd5a18xNmZhbGFOcnlfVFRaSE1sSXF2UzdlLUc3OElGdGJnOEZsZWlVeVFvMGNzWGIwdw?oc=5",
-        "theme": "「你的許光漢級戀愛體質是哪種？」測測看你最適合哪種「異國戀」或「姐弟戀」！",
-        "resultCount": 6,
-        "style": "唯美浪漫",
-        "description": "藉由許光漢的異國戀緋聞，設計一系列與感情觀、擇偶條件、對跨文化或年齡差戀愛的接受度相關問題，幫助使用者探索自己的戀愛體質，並幻想自己會與哪種類型的對象發展出浪漫關係。",
-        "id": "idea-3",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「你的許光漢級戀愛體質是哪種？」測測看你最適合哪種「異國戀」或「姐弟戀」！】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【唯美浪漫】"
-      },
-      {
-        "sourceCategory": "娛樂",
-        "sourceTitle": "【娛樂】周幼婷恢單後復出拍戲！「演單親媽」：要有勇氣改變 - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMixgJBVV95cUxObVM1eHlBY2ltOHpqR1RkT3ktcUFkQmJuTXh3cXd1dnZKazJJZUFMUUtRNHNIRGowUWV0WE90c01Wbno2MGtCWWpIUGJ2eEx2bEFGTE94MFllMXF2cDN6QU1Yb2dNakdYZmljanNMOXAtSTBldy1BVi0zWVB5c054WmZ0TkJfWERiTlFhcTBSc01YRFdsVF9jcDFiaThrcnUwWG9DdDJRb3c1cWZBWWE0MmJjRW90YWluMlRBblg4dHZ2YkNKX1hPR3dkZWRrSXI1MjhndFBkalFKV2pNX2FYcDY4MWg2NVBDaVNFTmo3WGp0VVZneThFaE82TmRkQ1lLaDJmOXBydVhqVk92cWhaa0dEOXdhNkhDYjFZdWJHN1VMMkFNZjNqTmM4eW9JWmcydkNhMl9Zc21uQ1VNOURMcWJDRGJDQQ?oc=5",
-        "theme": "「你的周幼婷式『勇氣改變』指數有多高？」測測看你如何面對人生轉折點！",
-        "resultCount": 5,
-        "style": "溫馨水彩",
-        "description": "借鑒周幼婷「要有勇氣改變」的態度，設計一個測驗，引導使用者思考在面臨人生重大轉變（如職涯轉型、感情狀態變化、挑戰新角色）時，會展現出多大的勇氣與韌性，並給予鼓勵和啟發。",
-        "id": "idea-4",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「你的周幼婷式『勇氣改變』指數有多高？」測測看你如何面對人生轉折點！】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【溫馨水彩】"
-      },
-      {
-        "sourceCategory": "財經",
-        "sourceTitle": "【財經】〈美股盤後〉AI強勢回血！標普創2025年4月來最佳單周 Sandisk飆16% Anthropic重返IPO價 - 鉅亨網",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41Rm5NZm5vcDlXa243YzVjVUNmT2ZGa3luYXZWaG1OVzd6X0xQZUh5ZnlONUVQNlJUY3g4VW9vSXV1OEtEYWxEbk9kZ0pQR1k?oc=5",
-        "theme": "「你的AI投資人格是哪種？」測測看你該all-in還是穩紮穩打？",
-        "resultCount": 6,
-        "style": "霓虹賽博",
-        "description": "以AI股強勢回歸為背景，設計一系列情境題，測驗使用者在面對新興科技趨勢和投資機會時，是屬於大膽all-in型，還是穩健觀望型，或是其他具有獨特風格的投資人格，提供有趣的投資心態分析。",
-        "id": "idea-5",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「你的AI投資人格是哪種？」測測看你該all-in還是穩紮穩打？】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【霓虹賽博】"
-      },
-      {
-        "sourceCategory": "財經",
-        "sourceTitle": "【財經】台股反彈「國家隊護盤」照樣猛！八大行庫再砸394億「連10買」台積電金額居冠、00406A張數稱王ETF、個股清單一次看 - Yahoo股市",
-        "sourceLink": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQZDlpWHl3VUNJRDNYdTBWTVMxcExHb05CcW9yTk4yMDhVd3dMZ3FfUEZMVVdWQWJ5a1JaVmZNODFsMHR3dHpjV3JTaUVRbGJfRDlGbTdrZUZZeG9JSF9RNGpCNnBDU1RWdlFLZnc2VVZRckRpc3pwQXJmXzJSeVBTZXdGYXJSVTYtZ3NCRkZoM0ZzdU14LWpVVjA1UWNlcDVvRUt3dDVLLWFjY0VlWWFRQWxiN1lMNFlNMmJDdGExTXIzUWFvdlQyb294WkpPQTl3OEwyanBkS1drWkZuNnZwckM1Ynp2NlNSemF0WlFfSXdhS0JzTndaVVdhQzBCX0xOTXRrblQwbWxsYmxnZXhock5EQnlnZDJyYXZCeDNJRlljcXhpVWt0TUtrWVJYbzBVTE9laTFyY2lmZlREWThhZXBndXFsbVdIcGxLWXJMbFk2WW4yb3RSdTVUY2xudllzNnlJ?oc=5",
-        "theme": "「你的『國家隊』級護盤哲學是？」測測看你該跟買台積電還是另闢蹊徑！",
-        "resultCount": 5,
-        "style": "極簡質感",
-        "description": "藉由台股國家隊護盤的現象，設計一個關於投資決策的心理測驗，讓使用者思考在市場波動時，會選擇跟隨主流、尋求安全感，還是保有自己的判斷力與風險偏好，找到適合自己的投資風格。",
-        "id": "idea-6",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「你的『國家隊』級護盤哲學是？」測測看你該跟買台積電還是另闢蹊徑！】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【極簡質感】"
-      },
-      {
-        "sourceCategory": "科技",
-        "sourceTitle": "【科技】馬斯克發錢了！宣布免費送全美兒童「2股SpaceX股票」 - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPRnlBMUJRemIzdDY5VGtSSjNqeElNSHpQdFBaeHJKbGxwRkNRRnNMUmFCTVM0aFZ0T2g5ZzYwcU1BazZjQlBwWHVIQVNEQm9WLXYzME44VGhtMmJRS2RFMUJBN3ZxNmJZZ19iS055aXNsOWJvSFFCX2tNdjBEaGR4THRaZzRqbU1jYkxKS3JUYjcyUXhsX0ExZHR4RnRZSlVHOUJCa2ViMnowbGdqaUVJelFiYXdCc1h2T0V2em1qTXNRdmtMV0c3WUxpdzl1SmNMZ2t6NkJ6cXhWcHRSLVBVd0gwN0Vlc01iQnJjMzA1OU1vaW9jZkhnbnhKUmIyekt1MDloMDdHcmw3ZXMxSVZ5N3BDTnB1NUI2YTdvTjNFSVNubFI5U0ctOHpSOUQxZlphOGx0Vk9OQQ?oc=5",
-        "theme": "「你的馬斯克式『未來佈局』能力是？」測測看你如何從小機會創造大財富！",
-        "resultCount": 6,
-        "style": "科幻冷冽",
-        "description": "借馬斯克送SpaceX股票給兒童的事件，設計一個測驗，探索使用者在面對潛在的未來機會或資源時，會抱持著怎樣的心態與規劃，是會將其視為長期投資、短期獲利、還是著重於知識與能力的累積，揭示其對「未來財富」的理解與策略。",
-        "id": "idea-7",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「你的馬斯克式『未來佈局』能力是？」測測看你如何從小機會創造大財富！】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【科幻冷冽】"
-      },
-      {
-        "sourceCategory": "科技",
-        "sourceTitle": "【科技】18家網銀用戶遭盜轉1742萬元 原因找到了！下載「這款追劇App」遭植入木馬 - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMinANBVV95cUxPZUF1ekF3VE04bDVYTWxtOXo3bXhKQ2I5cmU5NkZweDZrdTNFV0lpeVNXcmdhQVRFb2ZjLUZ6U1dfcHdjdWJQRXlQR3NfclNLNFQ1RENCT1FVR3dTT3gtYXpUYWl5QU1vQ3FzaXRHRGhzbDExM1gyNC1meHdoSXE4ZUpwTFZlVnp6NUlSaU1ON1NydTMxV0RXZXh4NTNFMlRnTzVJZXZMUkowbzBQWW5qdG1mcE44RlRueS1kblFrLW1qRjhBTkxQdE9xYTduMVpjXzJEZ0M4QV9ES0hrcWRaSFN5UEhhazVsN19uUFVZR05sX1V3YUd5QXphcHNobE5Qa3M5NGhuVi1PNmR6dDFYWE12U1U2VFp1TFVMcTdmOXNQMWVIRkdSaUY3a2FQWHhBNE9pUzNIQnl2amk5T3R0RVAyM28yV2g3NmQ2Zy1nMWxsNy00cERoYXVOb05EU1g2Z0ZCdUVSTWVkT2xSMktUVk4xYWhlZ0VzS1Z5YldtTDk1TmJkWG5hX2dyZHZvMWstT1RUNFdoMy1mcDZU?oc=5",
-        "theme": "「你的『數位防詐雷達』有多靈敏？」測測看你是不是手機木馬的潛在受害者！",
-        "resultCount": 4,
-        "style": "驚悚懸疑",
-        "description": "鑒於網路詐騙與木馬病毒的危害，設計一個情境模擬測驗，讓使用者檢視自己在面對可疑連結、下載應用程式、或網路交易時的警覺性與判斷力，提醒數位安全的重要性，並提供趣味性的風險評估。",
-        "id": "idea-8",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「你的『數位防詐雷達』有多靈敏？」測測看你是不是手機木馬的潛在受害者！】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【驚悚懸疑】"
-      },
-      {
-        "sourceCategory": "體育",
-        "sourceTitle": "【體育】李灝宇、鄭宗哲新隊友來了！121勝2138K明星強投加盟老虎 - Yahoo運動",
-        "sourceLink": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNZ3EyZHdZU1ZpVElUQ19fVW1YRUQ0WUdFZnRYLXkzdDlpS2FoQXJOZlJHMWtHRDZManl0Q1J1OHlGU3BQMi1UczMtZVMtS1ZqdnF2dTBuZzhQb0FOblRTcDZXNGcwOGptWmdST29DSVBpaDM0VV9JVGVWYzRJd3ZTb3ZrVm9nTkZUNkRlZ3BZdDc0RFAyQjZMU01FQVVSeXBpTkRyOGZqVlMxdFk4Nm0tY0FtY3Y4YTdsZk5LV01wdTBUNUQ1NTFaRFRuWElMWXk5cVlxMkstSk1SM1FmQ3NYN1BUaTl5UFJBbG1DRURFTTYtRmFmR2pCLUEtcEVoZHhyY0E1Q2NZU3VYUDRYOFBVWVlqZjFqeDNFaERrSTliLVlYV2tjanVxSkNWcTFieE5YRzZhT25LMHlBTUVzNGRyeWh5TTRxRkRlVkotX1k4dTFYa0IwNFdWZVdR?oc=5",
-        "theme": "「你的『夢幻棒球隊』新成員是？」測測看你如何融入新團隊並發揮關鍵作用！",
-        "resultCount": 5,
-        "style": "美式波普",
-        "description": "以職棒球隊加入新成員為發想，設計一個關於團隊合作與角色定位的心理測驗。使用者將透過回答問題，了解自己在新的團隊環境中，最適合扮演哪種類型的角色，並如何發揮所長，成為團隊不可或缺的一份子。",
-        "id": "idea-9",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「你的『夢幻棒球隊』新成員是？」測測看你如何融入新團隊並發揮關鍵作用！】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【美式波普】"
-      },
-      {
-        "sourceCategory": "體育",
-        "sourceTitle": "【體育】黑豹旗》見證歷史的時刻！ 台南海事隊史首度闖進4強 - 自由體育",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01ZVJFZnhaYi1sNzRMeHhVQUJOTmJIOVZ6SWJjOFNkd2d4VC1JdE1JYmlSRnAwRGlibEs4SUk0YnJsb1lTWnJuaHBIaXRNM0hrUkhxMWNSeTZ0SVBzYkpxcNIBZkFVX3lxTFBnVnptamxzdGpEU2h4eW1QS1dMSHBILTdFdzg1d19YVWVxSVVIeXdiT0lET3RUZmtERXRab1JVcTMtTTZNdXg0MWVKTG92dVNtR1VXSmc4THFaUVFqekNTQ1pXTzJpdw?oc=5",
-        "theme": "「你的『台南海事』級逆襲潛力是？」測測看你如何從默默無聞到一鳴驚人！",
-        "resultCount": 4,
-        "style": "清爽動漫",
-        "description": "借台南海事首度闖進四強的激勵故事，設計一個測驗，探索使用者在面對挑戰與逆境時，是否具備「黑馬」潛質，能夠堅持不懈、累積實力，最終突破自我，創造屬於自己的歷史性成就。",
-        "id": "idea-10",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「你的『台南海事』級逆襲潛力是？」測測看你如何從默默無聞到一鳴驚人！】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【清爽動漫】"
       }
     ]
   }
