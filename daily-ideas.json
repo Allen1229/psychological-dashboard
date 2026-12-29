@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-29",
+    "generatedAt": "2026-12-29T07:38:37.177Z",
+    "ideas": [
+      {
+        "sourceCategory": "娛樂",
+        "sourceTitle": "【娛樂】33歲林玉書維基遭標「逝世」！疑友人連發黑白照悼念 - Yahoo新聞",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSklBUUg5OGtQdDVVSjVWZTJRcG0wejdFcWJZa3hqbkxkWURheC1CNnB6UG5zTmtvdmlfcjdkaWJjR0l5Ny1HZEpPS3I4ZmJSTHFFOEo3b3JtYW45N2dsYUJRTW1lZlQ4c1VhSVB6bXpXaTl5LW9lZTNxMVh2cV9ZZ1owV0pDTXdReUM2SW1TeUlyNnhWNl9KVm1PbUhxUlJTUnJIR2pRV2tMc2x5YUNlTThKX3BGZ0k4Rmo5YW82RFhPSXlFOC0wMjlLS0xTZFRzS1lreWx2SWJmTHVKVTFqWWhpb2lhOUlHajkwRTN1aHlreWE2cVN2U0x2OWRBUnpFdnRkdzhYUEwycjV3aDNaQ1luUHpwU3EyZElPMWJrVWE0ZnBXcnpXaDZDXzFlandBbWdGVzlBbUYxbnh4TjVPXzJIUFRIdzdW?oc=5",
+        "theme": "【社群生死簿】你在朋友眼中的「人間蒸發指數」有多高？",
+        "resultCount": 4,
+        "style": "驚悚懸疑",
+        "description": "以維基遭誤標逝世及黑白照烏龍事件為發想，測驗人們在社群上過於神祕或常消失，容易引起親友什麼樣的搞笑誤會與關心，切合現代人社群焦慮話題。",
+        "id": "idea-1",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【社群生死簿】你在朋友眼中的「人間蒸發指數」有多高？】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【驚悚懸疑】"
+      },
+      {
+        "sourceCategory": "娛樂",
+        "sourceTitle": "【娛樂】升遷加薪不是夢！2027年4星座事業運旺 迎大轉機 - 東森電視",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE92UlRZYXNIUmh6MG1PMnhqZDhhaVFqTFVnSFU2NHhQeU5aNlUwSGNXaHREUkFYdmY2MHVxZU95UGlONkZIQmx3MU13?oc=5",
+        "theme": "【職場大翻身】預測你在幾歲會迎來職場生涯的超級大轉機？",
+        "resultCount": 5,
+        "style": "復古像素",
+        "description": "呼應提前布局未來事業運與升遷加薪的熱門話題，結合職場生存心理學，為上班族提供趣味的職涯轉機預測與突破盲點。",
+        "id": "idea-2",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【職場大翻身】預測你在幾歲會迎來職場生涯的超級大轉機？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【復古像素】"
+      },
+      {
+        "sourceCategory": "科技",
+        "sourceTitle": "【科技】詐騙有新招！手機跳「系統更新」他傻等兩天 網銀錢竟被轉光光 - Yahoo新聞",
+        "sourceLink": "https://news.google.com/rss/articles/CBMihANBVV95cUxQNTdUVkZyWFJLbGlvaEZGYU9yQmR2T2JXdXFlbjhkX1MxZDRRWjNkOHp1T0pUNHFRQkxMUG8xdFphSGIyNzJVQTd0ZzRTYUlIUERjNkdNTHVISkVBeTFIb0tMdHE5VXY4RnFqc0QyWTE3eGhNYVZRQXY2bndZR3FtaEt1QV9WQkNCMUo3NmZKX0V0c3V1dG5XYUVLTk45TjRUZ2J1Z2luOVlmcU1RMzJQRWJyYjhKZ2tOUWhIWEJleTFCV0lFcGc0UmFSc1JCVTR3UWRhRDJ3c1daaEFRZFgwcDlVT0x4Q2NtQzVtZzdlVlVKRkMzUVVXWnBCbzVFSXlsN2s2Y3h4Qm1yMWdIWVRiTkFQRC0yOTNJTFNIX0h2elJsZkgtQjZnWVlnck9KZjRrZGloUkExNjROVVZKajhRUmtxMGZoZU5lOVhHUXRGSm1IZU40TGpLSHNUQlloNUN2dlJsQW44M25GTUxGSFMzQ0laaEo4VU1qMUdDZVNrTEhSTWVU?oc=5",
+        "theme": "【防詐大考驗】你的「職場與情感防騙雷達」靈敏度有多高？",
+        "resultCount": 5,
+        "style": "霓虹賽博",
+        "description": "利用近期層出不窮的手機系統更新詐騙新聞，延伸至日常生活中面對各種甜言蜜語或陷阱時，使用者的識破能力與盲點在哪裡。",
+        "id": "idea-3",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【防詐大考驗】你的「職場與情感防騙雷達」靈敏度有多高？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【霓虹賽博】"
+      },
+      {
+        "sourceCategory": "科技",
+        "sourceTitle": "【科技】機器人逆勢撐盤！和大、穎漢3檔飆漲停 盟立爆量擠入成交量前十大 - Yahoo股市",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNRWhUSGNsLUpwSXAxd29rdUdOakNfcXFzbnNKeHZVdkUxUnhoRXN6UkdNS19FdkJfb3lHUl85d2QtclJsbjBWV3Y5MmZXdUM1ZFE0WENSVjc3ZjZFN2VfaTczbWNLWjNnMDFrSXhPdmRfZmxsLVNEVjN6SmZ2eGVyLTB4aGtkRTU4ekJxeHJGVk9rT2x6S08wZ3I2OW1xZExnWDd4ckkwbkdYTGZZcEVfUS01VjhWeGNZQmlmbUF1bU55bWs3bG1YMWFXd09kLXZJQmFFZEdhTXRBUTE5TXQ4NDBWRXhycTgyNVRlN1FwQWc0NEVpWFNwaWlIUG8xRXh6UUp6OHF2Z0pzTXZFVExCdUhuN29DcW9yUHFId2o5RDVVR0I3U1h4RkEzZGplTmpHN2J0LThFc2VjSmptNk5RSnhuNnZyUWVKcTg3QkJUM0lDVVpPTk5EYTVQVExtNl9kdVVzNXFHakdwWnVUcW5GNzJTbEh5aWVfb3JSODdJNXpCYkpZdS0tV2NTbGZId0JJa1A0SjJDRmhHOHY5dW1NLUdJVWYwTXFjM0NLMEsyOXg0TzAxUXVWZnRR?oc=5",
+        "theme": "【AI機器人魂】如果被植入晶片，你的內心會是哪一種AI人格？",
+        "resultCount": 6,
+        "style": "科幻冷冽",
+        "description": "以股市中機器人概念股逆勢飆漲熱潮為靈感，結合科技與人格特質測驗，探討現代人面對工作與生活時，是否也像機器人般精準運作或隱藏情感。",
+        "id": "idea-4",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【AI機器人魂】如果被植入晶片，你的內心會是哪一種AI人格？】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【科幻冷冽】"
+      },
+      {
+        "sourceCategory": "體育",
+        "sourceTitle": "【體育】NBA》火箭慘敗殘陣雷霆內部氣氛緊繃？主控賽後直言：從教練調度到戰術全被比下去 - Yahoo運動",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxONElJXzFxLUhpampLQ1VjU0I3S2tJRVI2YXBxWlRVeV9JeDRCbjlobjJtX1dFb1ZERVB1YVhETDdxNjNMQ3h2TkI1SUVVSDdLZDlyb0dLUnVrU1FQWlJEQWxBTzF0a1lsYXQwRUtIV3Roajl0UFF0a1p2UjBjWXRPcWhyRGNvVW1PTVRkRy1oaW9KR2FwTjRCLVlNQkphcE1tSUhhWWlHak95QzQzY05YUW84ZGNwbm5NVXV6MzRlSVBWaFEzYUkya0JOQzFDaHZhT3pKeXQ0RUd5T1hEYW5OOE1aNUh1dm5sS0FzcXhSNzhid0I5aUJ6Q3g1c1FKZi1TOUJ6QlVOa0dvakhwcVlfUktGRS10eVJjS3A1bFlvQmRNX1hlam9IZU9nekpGLVozR2lBUlU4d2h2ZEZSY1Jvd0dqRk00cUhZRGk5cUtjSzBVMkxmNXBLUHN5eE0wcnU1dU8wLUt1S3JwWHdSRHduQkJDNDNHeWFQZUg2c3Q0RjZvZWtXeldNQjZscmVISDVMRUFidWFBVVpmakNQN2lvYUNkX3J0NTl3VTV6aDdvTExIVmFtdC0wSGtPaFB1blVjdm5fdEgyeDM0a0FqYUY2cUlXN1RpVnIxSXlSNjBVdVRWMkVoSUNDdktUSmItSHRC?oc=5",
+        "theme": "【球場指揮官】在團隊衝突與壓力下，你是哪一種危機應變的王牌教練？",
+        "resultCount": 4,
+        "style": "立體拼接",
+        "description": "以NBA賽後檢討、教練調度與內部氣氛緊繃的新聞為背景，測驗使用者在面對團隊合作壓力與質疑時的領導風格與心理素質。",
+        "id": "idea-5",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【球場指揮官】在團隊衝突與壓力下，你是哪一種危機應變的王牌教練？】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【立體拼接】"
+      },
+      {
+        "sourceCategory": "體育",
+        "sourceTitle": "【體育】中職》IG自曝將來台！獅隊傳延攬曾破「山羊魔咒」冠軍成員 - 自由體育",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BWU8tQkxPNUtzTmhkek5ycXNVbU9YMmE1MDNPSlBCREQtLXpfZlFaRWtfaUFfUmNmUmlWRUtJM213NnFYOVVlRmNHbE9GeENJbVY3NWlHellFVHA1UnVMWdIBZkFVX3lxTE1fR3NlWjlzZlFWaWVXelliMEtENWwtZWF1TXZteEZpRm16WWhzbEplODVtV0tROW55THNfRVRQU0FPZi1WVjFQRnJycDJhRnlZVUxGOWRlTERxbzN4MXcxTzAtb2xEZw?oc=5",
+        "theme": "【破除魔咒】測你的人生正處於哪一種「幸運加持」或「神祕魔咒」中？",
+        "resultCount": 5,
+        "style": "奇幻魔法",
+        "description": "結合棒球界知名的「山羊魔咒」與大咖冠軍成員來台話題，為大眾解讀近期生活是否卡關，以及該如何打破魔咒迎來轉運時刻。",
+        "id": "idea-6",
+        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【破除魔咒】測你的人生正處於哪一種「幸運加持」或「神祕魔咒」中？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【奇幻魔法】"
+      }
+    ]
+  },
+  {
     "id": "2026-12-28",
     "generatedAt": "2026-12-28T07:21:21.956Z",
     "ideas": [
@@ -764,111 +836,6 @@
         "description": "以大谷翔平堅持二刀流、挑戰極限的精神為靈感，測驗使用者面對人生挑戰時的野心、多工處理能力與突破框架的勇氣。",
         "id": "idea-10",
         "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【【極限挑戰】你是哪一種「人生大實驗家」？體內藏著多少瘋狂潛能？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【美式波普】"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-21",
-    "generatedAt": "2026-12-21T06:14:42.516Z",
-    "ideas": [
-      {
-        "sourceCategory": "國內",
-        "sourceTitle": "【國內】蔣萬安二波小內閣 再延攬白營人士、盧媽、高虹安借將「Z9大神」掌資訊 - UDN",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95MFk3aVNhdlZVRVM5LVJPV3pzLVoxMV80M0FDVWhXYjBOTGFnMWVLN2RyYXdqcFRodHhzVDhqY04zY05oZ1ZKekpoSFFCQjRON3NZ0gFYQVVfeXFMT2NReV9QbGVkcGFqOWNzTmllaWYwNEhyMkltcDZWMGtMbnhFYWhYNEVlMG5CdW5hRE93VkM0NExwWEZrV09icndYVUcyMEhuMWIwZUl3ZTR5bw?oc=5",
-        "theme": "「政壇綠葉還是搶手C位？」測你是哪一種跨界生存的高手！",
-        "resultCount": 4,
-        "style": "懷舊報刊",
-        "description": "呼應政治圈跨黨派延攬人才與借將的熱門話題，將職場求職與跨界挖角心態包裝成心理測驗，吸引關注職場生態與人際策略的族群。",
-        "id": "idea-1",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「政壇綠葉還是搶手C位？」測你是哪一種跨界生存的高手！】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【懷舊報刊】"
-      },
-      {
-        "sourceCategory": "國內",
-        "sourceTitle": "【國內】林信吾殺兩警卻逃死　徐國勇痛批判決並籲上訴：司法不能孤立於民意之外 - 三立新聞網SETN.com",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YQk42MGV3d0RZQjY1dlBfSXR2cE5PSmlXUjFZd1F3LTlSSGVYNEJ1ZEZzZTBZSk5rdXVsdmYybUtZZHB5dThrMtIBTEFVX3lxTE1wNFlOMFJjRDQ0a2U5Z2dic0RNN2htb1FveFJKMWhld0pwODRqTE9yUkhIUk5uYkotYnhKMVdDSFBqNWYycFRqWnR4ZXA?oc=5",
-        "theme": "「正義魔人還是理性派？」測你在道德天秤上的真實立場",
-        "resultCount": 5,
-        "style": "驚悚懸疑",
-        "description": "針對重大社會刑案與司法判決引發的民意衝突，測驗受試者內心深處對於「情感正義」與「理性法治」的傾向，引發共鳴與討論。",
-        "id": "idea-2",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「正義魔人還是理性派？」測你在道德天秤上的真實立場】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【驚悚懸疑】"
-      },
-      {
-        "sourceCategory": "娛樂",
-        "sourceTitle": "【娛樂】佳娜曝遭經紀人飆罵 拍短影音被嗆「浪費時間」 ！揭年收狠打臉 - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOemxsd2k0ZFJmZ28wOEh6TENDaG43RGZoLXVCT01ubHdBTFNBNzQ4Nl9DcGZoVWFqMmdoSkNmNHFGbUNzZTlFYll6XzdhQ0QwZFJXTnh2Uy13VWpUaElkOWRMZEJ6YVBrRWxPb0JDY0xTVjFKdEZLeGthdmsydXdBZzZNaFoxRi1Ldy1BZlEzRDVNQ1drTFNfYnFWU2g5aVAxbFVBME5OWEg3N05uWjRuX3dHbGVSLVlDT1g5V21QMWJLdDM5dGVaOTJaMUFLR2p3YUU4T1oxVi0tWVc0UzZ4UVRxUEtleXRsNUZ6S2QwTENrc1JNT0lvMG9wUkpFdGxyak5HOG5XZ1h2NERQeUFvOXVKRE9rWS13YWdjRFNtc1ZBd2hTUXdqSW9Ubl8tRUZ1czVLMFQtZ0ZXT2RqVmVfTUIzbWVxc1VvbDdXakJSVThXazZ2UzBPQzREM1F5dmJmVV90TzRmOERWVmI1eUVJdE4zLUZJVXh1VzQ0V3dWc3lfR3M?oc=5",
-        "theme": "「職場唱衰退散！」測你如何用實力狠打酸民的臉",
-        "resultCount": 6,
-        "style": "千禧Y2K",
-        "description": "結合藝人被經紀人看衰卻用收入反擊的熱門話題，滿足年輕族群面對質疑時想證明自己的心理需求，極具社群傳播力。",
-        "id": "idea-3",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「職場唱衰退散！」測你如何用實力狠打酸民的臉】\n2. 結果數量：6，並請自行根據主題設定 6 種細微不同的人格分析結果。\n3. 風格：【千禧Y2K】"
-      },
-      {
-        "sourceCategory": "娛樂",
-        "sourceTitle": "【娛樂】大咖男神16年不拍戲還是賺！傳房產持有8年暴漲3倍 超狂身家曝光 - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPOEdWa2R4WmxlSzlmOFd2QS1nOU40bUdUOFo0dDZoSjdjSk1Nc3VDakxnOWdkT19ITVh6M19neDR3U3kwa1JmeENaQUlkUFlqaXpxa3R6b1c3eUFyMHpDOV9lQlAzdV95aElLekhlc2x2cVdfXy1RUm1YazlfTkNJS3RlT0swNGJRd1g5VFNzeVZ6a3Z4T1UteXdGT1FKMnpDWEZDRk4wNVFjd3hjRjIyRzBteTFVZ01XVWdCMFVhZFo5Nl9jZThpT0ZUWWVabjQ2bFBHS0QyQzQ1XzZxaHVsbWd3bVhqbUpDMXI0QW5JZ2dXaDNpRE9EeHJfb091Y0hPLUhGemZxVmM4SWNMbFkzRDFGdnhDM3c2bWNUMzNTOHlsdndfRUpUSnJUbjJ4OFhVM0lSaFZ6TG1XbUwycWdCbE9Ub0JQdWd5WjBjUFVJdWhiWVJKR3RoWGh0bEFBaEJEQUdDaU9mLVZ3d2drQnkwenk5S0JYTDhQVTlKeXgzSDBJVmlzdTdjMzBXQ2NhRjhCb1A0?oc=5",
-        "theme": "「被動收入達人」測你是哪一種天生躺賺的富翁磁鐵？",
-        "resultCount": 4,
-        "style": "奢華宮廷",
-        "description": "以男神長年不拍戲卻靠房產暴賺的話題切入，吸引對理財、被動收入與財富自由有憧憬的現代大眾。",
-        "id": "idea-4",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「被動收入達人」測你是哪一種天生躺賺的富翁磁鐵？】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【奢華宮廷】"
-      },
-      {
-        "sourceCategory": "財經",
-        "sourceTitle": "【財經】國泰世華銀遭外部攻擊！銀行啟動緊急應變 客戶自保方法一次看 - 經濟日報",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LYl9fUGIyWFVBNjVFc0ZQSXZTT3picF9CUGx2WTFHdUdHWFRUZWFCU19mTnJaUFNsb0F3TkxDQVNTekZKN2tQaFZHX2VjcWdrN0Rkb0J2RXZFd9IBX0FVX3lxTFBKRUJXaXF4SWcxeUIwN1JHSi1rZUw2VTdLUklxVmIwUzdzVDE5UDlDUTJzRW5yal9Yd3N5R3prcm5Nc2pkYmVscHhYZUxQa0xsUGFadGJDQVVudER4QkZJ?oc=5",
-        "theme": "「危機應變指數」測你在突發混亂中的生存防禦力有多高？",
-        "resultCount": 5,
-        "style": "科幻冷冽",
-        "description": "由銀行遭受外部攻擊引發的資安危機切入，包裝成個人面對突發狀況與危機處理的心理測驗，具實用與趣味性。",
-        "id": "idea-5",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「危機應變指數」測你在突發混亂中的生存防禦力有多高？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【科幻冷冽】"
-      },
-      {
-        "sourceCategory": "科技",
-        "sourceTitle": "【科技】人類最後尊嚴？世界冠軍「首局4：21」慘敗機器人 石宇奇：幾乎沒弱點 - Yahoo運動",
-        "sourceLink": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNRFozSFBFdkx2VXdiOGRraEpUNGdzdzdnX0VBVTBqUThCUlFwTmgza0ZoVTlBbVg2UHdwOWYxb3hGcllKcDNBaVpuT1pNdVRDc0thaFdpa19DZENuQjNGdnhMNUZFM2FKZ0d5WjA5UFZ2Z0QyWHVqN2hJM1k0WXdHbVk1M0xReW9KMW1qVU53MWRyblVPWkRmVU9xc0tTZDI3bjc0clVOQjlwRGFOMDJUMUFvcmRRbk5oVW90QXhKMURNdWNSSERPdDZaMFpDVG5ISWVLbWRybDVVMG1UeVFYWjNQVEdyNUdGRFFTQUEtVC1lZFdDUEZzT3lCdnNVOFNNT2tVaTg0VEg3Vzl5OFUwbmx3YTBpMmVmdUcxd1F2TExYTjV5QWI5UjEzeHAwRmJ3R0E?oc=5",
-        "theme": "「人機大戰誰能贏？」測你離AI化的『無敵工作機器』還有多遠？",
-        "resultCount": 5,
-        "style": "霓虹賽博",
-        "description": "結合羽球世界冠軍慘敗給AI機器人的熱門時事，探討人類與人工智慧的競爭，吸引科技迷與上班族測驗自己是否像機器人一樣高效無情。",
-        "id": "idea-6",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「人機大戰誰能贏？」測你離AI化的『無敵工作機器』還有多遠？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【霓虹賽博】"
-      },
-      {
-        "sourceCategory": "科技",
-        "sourceTitle": "【科技】醜聞後發聲！黃仁勳暗批Anthropic限制AI研究 馬斯克喊「說得對」 - Yahoo新聞",
-        "sourceLink": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPMXBkeTloYWpkcG5SSll5dURmeXVsRTFacjBHZ0Q3YlN6c3BkVlRoMnNMQ1RVVGdXbzdZbm85MFNqWGhDem9tdU5taFE5ekRBY3prRjVUT29DTEZjU1FmbE94cTB6eTRDWTZ5NUJxaVV2R3ZDTk1XTWxMdE5YeEhVS2E3b1JXMnZHSWt0UXFMU2NFYjJzOEJEeEhScVlFRGI1NF9SR3drWm8zSHJGSVdLV2k1bVBERDlYVk9IaG0zeWdrUkNCTVpZbHJsd2pTTXVVczZyWHJxWUFFVWZ1Z0t2aVd0YXZ2bXFkRF9JWWF2VG1MNkszQ0x6cjRvTkJad0FFOUhZZXJ2NUZvd3ZQaXZMdXhRVlBDcFlaR0psRWlHNm5YM1FoWnB5cHdXZVpkdm1HenBsdUlUZEpuY2l2aGVpT3pVZzJxVWlJM19LWm9lakZkSzhvTEphQ1dKMENNMjFaUEE?oc=5",
-        "theme": "「科技巨頭魂測驗」你是黃仁勳派的創新狂人，還是馬斯克的顛覆者？",
-        "resultCount": 4,
-        "style": "立體拼接",
-        "description": "搭上AI教父黃仁勳與馬斯克的名人互動力學，測驗使用者的創新風格與叛逆指數，極具科技圈話題度。",
-        "id": "idea-7",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「科技巨頭魂測驗」你是黃仁勳派的創新狂人，還是馬斯克的顛覆者？】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【立體拼接】"
-      },
-      {
-        "sourceCategory": "體育",
-        "sourceTitle": "【體育】PLG》車侑城先發告吹的原因超烏龍 蔡文誠點出他未來課題 - Yahoo運動",
-        "sourceLink": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNdzgzQV9KY09SYzFJUnh3OGlKZ19ZSDVaSGlTc3Q2SE1nQTlWeGRiUTFxLXJvV0xIZTJMUFBMR1dSZzNMS3hsb0F3TjlJdUZDTXJxUXJxNFYwTXVfRS1odTgxN1ZDS3gtUVlRQVFHVFRNN0NCMWhGbmhHX01RX0Q4dHRDTVU4SU4wUWMyQ1lwSjJJLVJvYXBSRkpaWFI4WUIyZW05d2lRRjhzYW1LUFpkeVVjMlJnNmNjMnoxNldzVkFNcFRhc0ItbmUtSVphWVBPTVB1QW5LZnlrczk0Tnllc2xhWnltUFhiOHJBSVNGdjVIOUZFendaTlQ1FjNXVk1uVUxicERNT2U0V3RBQmhjeGZLcWtoUFFONTJ0SVZ3WU84T3EzTzBqaDJQOGt2YkItV0tVN1N3a3VVYWVpbTUweXJnV2JQS1BZYUpZb1dyQ2V6ODZpUnZxTDdYWjRoNGZwaEsyT2pMRkZ2b2lOOWJ4ak9rWURCbms?oc=5",
-        "theme": "「烏龍王還是大意失荊州？」測你出包時的『神救援』指數",
-        "resultCount": 4,
-        "style": "搞怪幽默",
-        "description": "以球員因為烏龍事件導致先發告吹的趣味新聞切入，測驗大家在生活或職場中遇到陰溝裡翻船時的反應與脫困能力。",
-        "id": "idea-8",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「烏龍王還是大意失荊州？」測你出包時的『神救援』指數】\n2. 結果數量：4，並請自行根據主題設定 4 種細微不同的人格分析結果。\n3. 風格：【搞怪幽默】"
-      },
-      {
-        "sourceCategory": "體育",
-        "sourceTitle": "【體育】中職／史上第2位MLB百勝投手加盟龍隊？前一人曾獲世界大賽冠軍 - UDN",
-        "sourceLink": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52Y05LZHc1OXQ2WGp5emd3aVZRdFRFYXBlMkYwTVhIN3BvOGxLS0UwMlVxYk10cnVlWWJJcmFTbExucFMwVHdnazEyYlQtR0pU0gFWQVVfeXFMTjBoLVpOa2c2NVUyVE1OVmNjX19jSlRpbjFQVkoxSDJ3TXlfNDlUOXhDM3NueTlnMU5xV2REMEFieDFTWVdRcWtfcnhfMFExam1rZ0duTUE?oc=5",
-        "theme": "「王牌球星降臨」測你在團隊中是那顆無可取代的『勝投王』嗎？",
-        "resultCount": 5,
-        "style": "美式波普",
-        "description": "呼應大咖MLB百勝投手加盟中職的重磅體育消息，測驗個人在團體協作中是否具有決定勝負的王牌特質。",
-        "id": "idea-9",
-        "aiPrompt": "請根據以下資訊製作一個心理測驗小遊戲：\n\n1. 主題：【「王牌球星降臨」測你在團隊中是那顆無可取代的『勝投王』嗎？】\n2. 結果數量：5，並請自行根據主題設定 5 種細微不同的人格分析結果。\n3. 風格：【美式波普】"
       }
     ]
   }
